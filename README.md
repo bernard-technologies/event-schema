@@ -93,6 +93,7 @@ Sample message
       "numberPlate": "IXXX42",
       "numberPlateOrigin": "AT",
       "numberPlateArea":"I",
+      "numberPlateLines": 1,
       "numberPlateRect": {
          "h": 44,
          "w": 109,

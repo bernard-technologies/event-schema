@@ -539,6 +539,10 @@
                 {
                     "type": "string"
                 },
+                "numberPlateLines":
+                {
+                    "type": "integer"
+                },
                 "numberPlateImage":
                 {
                     "type": "string",
