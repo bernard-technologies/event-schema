@@ -32,7 +32,7 @@
                 "name":
                 {
                     "type": "string"
-                },   
+                },
                 "metadata": {
                     "$ref": "#/definitions/metadata"
                 },
@@ -113,7 +113,7 @@
                     "type": "string",
                     "format": "date-time"
                 },
-                 "parkingJourney": 
+                 "parkingJourney":
                 {
                     "type": "boolean"
                 }
@@ -380,6 +380,58 @@
                             "subClass":
                             {
                                 "type": "string"
+                            },
+                            "trackUuid":
+                            {
+                                "type": "string"
+                            },
+                            "objectScore":
+                            {
+                                "type": "number"
+                            },
+                            "numberPlate":
+                            {
+                                "type": "string"
+                            },
+                            "numberPlateOrigin":
+                            {
+                                "type": "string"
+                            },
+                            "numberPlateArea":
+                            {
+                                "type": "string"
+                            },
+                            "numberPlateLines":
+                            {
+                                "type": "number"
+                            },
+                            "numberPlateRect":
+                            {
+                                "type": "object",
+                                "properties":
+                                {
+                                    "x": { "type": "number" },
+                                    "y": { "type": "number" },
+                                    "width": { "type": "number" },
+                                    "height": { "type": "number" }
+                                },
+                                "required": ["x", "y", "width", "height"]
+                            },
+                            "vehicleRect":
+                            {
+                                "type": "object",
+                                "properties":
+                                {
+                                    "x": { "type": "number" },
+                                    "y": { "type": "number" },
+                                    "width": { "type": "number" },
+                                    "height": { "type": "number" }
+                                },
+                                "required": ["x", "y", "width", "height"]
+                            },
+                            "numberPlateImage":
+                            {
+                                "type": "string"
                             }
                         },
                         "required":
@@ -562,12 +614,12 @@
                     "type": "string",
                     "format": "date-time"
                 },
-                "path": 
+                "path":
                 {
                     "$ref": "#/definitions/originDestinationEvent/properties/movementPath"
                 },
                 "numberPlateRect":
-                {   
+                {
                     "$ref": "#/definitions/rectangle"
                 },
                 "vehicleRect":
@@ -587,7 +639,7 @@
         "rectangle":
         {
             "type": "object",
-            "properties": 
+            "properties":
             {
                 "x":
                 {
