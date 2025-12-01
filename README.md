@@ -34,7 +34,7 @@ Sample message
       "id":"79031920-6239-471e-a3d7-f241b7753fd0",
       "name":"streamname"
    },
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
@@ -68,7 +68,7 @@ Sample (counting event) with metadata
       "id":"79031920-6239-471e-a3d7-f241b7753fd0",
       "name":"streamname"
    },
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
@@ -115,7 +115,7 @@ Sample message
       "id":"79031920-6239-471e-a3d7-f241b7753fd0",
       "name":"streamname"
    },
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
@@ -164,7 +164,7 @@ Sample message
         "coordinates": [47.2692, 11.4041]
       }
    },
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
@@ -214,7 +214,7 @@ Sample message
         "coordinates": [47.2692, 11.4041]
       }
    },
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/"
 }
 ```
@@ -288,7 +288,7 @@ Sample message
       "id":"79031920-6239-471e-a3d7-f241b7753fd0",
       "name":"streamname"
    },
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
@@ -321,7 +321,59 @@ Sample message
     "triggerType": "time",
     "capacity": 20
   },
-   "version":"5.0",
+   "version":"6.0",
+   "eventSchema": "https://swarm-analytics.com/schema/event/",
+   "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
+   "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
+}
+```
+
+### Region of Interest with ANPR 
+
+Sample message
+```json
+{
+   "node":{
+      "id":"99031920-6239-471e-a3d7-f241b7753fd0",
+      "name":"test"
+   },
+   "stream":{
+      "id":"79031920-6239-471e-a3d7-f241b7753fd0",
+      "name":"streamname"
+   },
+  "regionOfInterestEvent": {
+    "objects": [
+      {
+        "class": "person", 
+        "trackId": 23, 
+        "dwellTime": 19,
+        "objectScore": 1,
+        "numberPlate": "IXXX42",
+        "numberPlateOrigin": "AT",
+        "numberPlateArea":"I",
+        "numberPlateLines": 1,
+        "numberPlateRect": {
+           "h": 44,
+           "w": 109,
+           "x": 1138,
+           "y": 926
+        },
+        "vehicleRect": {
+           "h": 603,
+           "w": 421,
+           "x": 961,
+           "y": 401
+      }
+      }
+    ],
+    "roiId": "69031920-6239-471e-a3d7-f241b7753fd0",
+    "roiName": "R1",
+    "state": "occupied",
+    "timestamp": "2020-01-02T14:59:27.85136Z",
+    "triggerType": "time",
+    "capacity": 20
+  },
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6"
@@ -389,7 +441,7 @@ Sample message
 Sample message
 ```json
 {
-   "version":"5.0",
+   "version":"6.0",
    "eventSchema": "https://swarm-analytics.com/schema/event/",
    "uuid": "123456a7-dd2d-4016-b9ff-530ab24e5f98",
    "tenantId": "e1df4def-6770-41bd-b3a8-9876549251e6",
