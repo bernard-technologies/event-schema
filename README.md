@@ -1,3 +1,14 @@
+# 🚨 ARCHIVED REPOSITORY — MOVED TO NEW LOCATION
+
+**This repository is archived and no longer maintained.**
+
+The **current and authoritative Event Schema documentation** is now hosted at:
+
+👉 **https://docs.bernard-gruppe.com/events/schema/**
+
+Please use the new location for all schema references, updates, and integration work.
+
+
 # Event Schema
 
 This specifies the JSON schema (https://json-schema.org/) for generated events. Messages can be validated against the schema e.g. on https://www.jsonschemavalidator.net/.
